@@ -1,16 +1,18 @@
-## Hi there 👋
+# Sam Timothy
 
-<!--
-**samt-source/samt-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design ways to audit and oversee AI agents in enterprise and
+public-sector workflows.
 
-Here are some ideas to get you started:
+## Main project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[agent-action-audit-record](https://github.com/samt-source/agent-action-audit-record)**
+
+An open record format and human-oversight checklist for AI agent actions.
+
+## Related work
+
+- [Zero-trust framework for SharePoint data sync](https://github.com/samt-source/ZeroTrust-SharePoint-DataSync) ([DOI](https://doi.org/10.5281/zenodo.17585237))
+
+## Use it or improve it
+
+Using the format? Please [open an issue](https://github.com/samt-source/agent-action-audit-record/issues) and tell me how.
