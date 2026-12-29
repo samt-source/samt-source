@@ -1,10 +1,10 @@
 ### Sam Timothy
 
-**Systems Architect · Audit and Human Oversight for AI Agents · Open Standards**
+**Founder and Principal Solution Architect · Audit and Human Oversight for AI Agents · Open Standards**
 
 I build automation and AI systems for government and regulated organizations, and I work on a narrow question: when an AI agent or an automated workflow takes an action, can you prove later who acted, on whose authority, what the approver saw, and whether the approval matches what actually ran?
 
-Founder, [Sysfleet Consulting LLC](https://www.sysfleets.com) · Lynchburg, Virginia · ORCID [0009-0007-2851-9401](https://orcid.org/0009-0007-2851-9401)
+[Sysfleet Consulting LLC (d/b/a Sysfleet Tech Solutions)](https://www.sysfleets.com) · Lynchburg, Virginia · ORCID [0009-0007-2851-9401](https://orcid.org/0009-0007-2851-9401)
 
 ---
 
