@@ -13,6 +13,7 @@ I build automation and AI systems for government and regulated organizations, an
 | Project | What it is | Archive |
 |---|---|---|
 | [Agent Action Audit Record (AAAR)](https://github.com/samt-source/agent-action-audit-record) | A small record format, review checklist and Python package for consequential actions by AI agents and workflows. Ties each approval to the exact action that ran. v0.2 | [10.5281/zenodo.25644347](https://doi.org/10.5281/zenodo.25644347) |
+| [Open Alert Pages](https://github.com/samt-source/open-alert-pages) | A free tool that builds multilingual emergency alert pages from the FCC's official alert templates and keeps an audit record of what the public was shown. Working prototype, not affiliated with the FCC. [Try it](https://sysfleets.com/open-alert-pages/) | |
 | [Governance First Authorization for Power Pages](https://github.com/samt-source/governance-first-authorization-architecture-for-microsoft-power-pages) | Membership driven access control with explicit approval and full auditability for regulated portals | [10.5281/zenodo.18603960](https://doi.org/10.5281/zenodo.18603960) |
 | [Zero Trust SharePoint Data Sync](https://github.com/samt-source/ZeroTrust-SharePoint-DataSync) | A least privilege framework for bulk data synchronization, aligned with NIST SP 800-207 and SP 800-53 | [10.5281/zenodo.17585237](https://doi.org/10.5281/zenodo.17585237) |
 | [Power Automate Desktop White Papers](https://github.com/samt-source/PowerAutomateDesktop-WhitePapers) | Environment detection, multi stage deployment and CI/CD patterns for desktop automation | [10.5281/zenodo.17470281](https://doi.org/10.5281/zenodo.17470281) |
@@ -24,7 +25,7 @@ I build automation and AI systems for government and regulated organizations, an
 - OWASP Agent Control Standard: [issue #857](https://github.com/GenAI-Security-Project/agent-control-standard/issues/857#issuecomment-8082200894), batch approval of agent actions
 - CoSAI Workstream 4, Secure Design Patterns for Agentic Systems: [issue #400](https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/issues/400#issuecomment-8082503025)
 - CoSAI Workstream 3, [Shared Responsibility Framework](https://github.com/cosai-oasis/ws3-ai-risk-governance/tree/main/shared-responsibility-framework)
-- FINOS AI Governance Framework: [issue #481](https://github.com/finos/ai-governance-framework/issues/481), worked example for batch approvals
+- FINOS AI Governance Framework: [issue #481](https://github.com/finos/ai-governance-framework/issues/481) and [PR #485](https://github.com/finos/ai-governance-framework/pull/485) (open), worked example for batch approvals
 - FINOS OpenEAGO: [issue #77](https://github.com/finos-labs/open-eago/issues/77), binding human approval to the executed plan
 - OWASP Citizen Development Top 10: [issue #49](https://github.com/OWASP/www-project-citizen-development-top10-security-risks/issues/49#issuecomment-7852711724)
 
